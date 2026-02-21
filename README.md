@@ -26,10 +26,11 @@ A RESTful backend API for a Store Rating System built with Node.js, Express, and
 
 dir tree :
 
+```
 store-rating-app
-|_backend
-  |__frontend
-     |__public
+|--backend
+  |--frontend
+     |--public
       --src
       --index.html
       --.env
@@ -40,6 +41,7 @@ store-rating-app
    --app.js
    --package.json
    --package-lock.json
+```
 
 
 
